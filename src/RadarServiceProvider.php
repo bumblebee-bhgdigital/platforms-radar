@@ -35,6 +35,7 @@ class RadarServiceProvider extends ServiceProvider
         if (config()->has('radar.routing') && config()->has('radar.navigation') && PlatformCore::modulesTableExists()) {
             PlatformCore::registerModule([
                 'key'        => 'radar',
+                'maturity'   => 'beta',
                 'title'      => 'Radar',
                 'group'      => 'dev',
                 'routing'    => config('radar.routing'),
